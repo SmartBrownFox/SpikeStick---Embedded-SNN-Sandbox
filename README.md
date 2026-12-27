@@ -5,7 +5,7 @@
 
 A Spiking neural network (SNN) on a $15 wearable. Leaky integrate-and-fire (LIF) neurons running on the M5StickC Plus2 (ESP32).
 
-I built this to prove that biologically-plausible computing doesn't need a GPU, using the analogy: All you need to prove something only a bucket, a faucet, a leak, and a quarter TSP of salt.
+I built this to prove that biologically-plausible computing doesn't need a GPU, using the analogy: All you need to prove something is only: a bucket, a faucet, a leak, and a quarter TSP of salt.
 
 Platform Board Framework License: **BSD 3-Clause Status**
 
