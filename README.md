@@ -126,7 +126,7 @@ SpikeStick/
 ## The Cross-Validation Principle
 A neural network you can't verify would be a neural network you're just hoping works. I will run each milestone to be checked against Brian2.
 
-Brian2 is an established, peer-reviewed Python SNN simulator and it runs on the identical math.
+Brian2 is an already established, peer-reviewed Python SNN simulator and it runs on the identical math.
 
 If any of the "buckets" leak differently in C++ than in Python, would prefer to find out before trusting the hardware.
 
@@ -152,7 +152,7 @@ Repeat the notice in documentation/materials shipped with binary distributions.
 
 Names may not be used for endorsement, you can fork and use SpikeStick, but you can't advertise a product with "SpikeStick" or the author's name implying official backing.
 
-That's the whole deal. Fork it, learn from it, build on it — just leave the credit line standing.
+Fork this project, learn from it, build on it, just leave the credit line standing.
 
 <div align="center">
 
