@@ -3,9 +3,9 @@
 # SpikeStick 
 ## The Embedded SNN Sandbox
 
-A Spiking neural network (SNN) on a $15 wearable. Leaky integrate-and-fire (LIF) neurons running on the M5StickC Plus2 (ESP32).
+A Spiking neural network (SNN) on the M5StickC Plus2 (ESP32). Uses Leaky integrate-and-fire (LIF) neurons to create an artificial neural network that is able to run on a device smaller than a thumb-drive.
 
-I built this to prove that biologically-plausible computing doesn't need a GPU, using the analogy: All you need to prove something is only: a bucket, a faucet, a leak, and a quarter TSP of salt.
+I built this to prove that biologically-plausible computing doesn't need a GPU, using my made-up analogy: a bucket, a faucet, a leak, and a quarter TSP of salt.
 
 Platform Board Framework License: **BSD 3-Clause Status**
 
@@ -13,9 +13,9 @@ Platform Board Framework License: **BSD 3-Clause Status**
 
 ## What is this?
 
-SpikeStick is a from-scratch, dependency-light spiking neural network (SNN) that runs on-device on an M5Stack StickC Plus2 which is a wearable ESP32 microcontroller the size of a thumb drive.
+SpikeStick is a dependency-light spiking neural network (SNN) that runs on-device, in which I am using an M5Stack StickC Plus2 which is a wearable ESP32 microcontroller the size of a thumb drive.
 
-Instead of artificial neurons whcih are used in deep learning settings (continuous activations, matrix multiplies, GPUs), this project uses leaky integrate-and-fire (LIF) neurons which is the abstraction equivalent (equivalent being used loosely) computational neuroscientists use to model real biological neurons.
+Instead of artificial neurons whcih are used in deep learning settings (continuous activations, matrix multiplies, GPUs), this project uses leaky integrate-and-fire (LIF) neurons which is the abstraction equivalent ("equivalent," being used loosely) computational neuroscientists use to model real biological neurons.
 
 The information is carried by discrete spikes, not floats.
 
@@ -73,7 +73,7 @@ As you can see, nothing here needs a GPU, a cloud account, or a subscription. Th
 
 ### Prerequisites
 
-[VS Code](https://https://code.visualstudio.com/) or [VSCodium](https://vscodium.com/) (I use) with the [PlatformIO IDE extension](https://platformio.org/platformio-ide)
+[VS Code](https://https://code.visualstudio.com/) or [VSCodium](https://vscodium.com/) (What I use) with the [PlatformIO IDE extension](https://platformio.org/platformio-ide)
 
 A USB-C **data cable** (**NOT** charge-only. The cable **NEEDS** to be capable of file transfer.)
 
@@ -89,7 +89,9 @@ cd SpikeStick
 # Build
 pio run
 
-# Flash (replace COM port — on Windows check Device Manager, Linux: /dev/ttyUSB0 or /dev/ttyACM0)
+# Flash (**replaces COM port**)
+# On Windows: check Device Manager
+# On Linux: /dev/ttyUSB0 or /dev/ttyACM0)
 pio run -t upload --upload-port COM5``
 
 # Watch serial output
@@ -118,31 +120,32 @@ SpikeStick/
 - **M2 | LIF neuron core:** the single neuron, integer/fixed-point math, me doing manual math for the docs tab
 - **M3 | Spike encoding:** IMU signal → spike train (rate coding)
 - **M4 | Network:** small LIF population, raster plot on the TFT display
-- **M5 | Sonification:** buzzer mirrors spike activity (getting to hear your neurons!)
+- **M5 | Sonification:** buzzer mirrors spike activity (getting to hear the neurons!)
 - **M6 |  Brian2 cross-validation:** firmware vs. reference simulator, side-by-side
 - **M7 |  STDP learning:** synapses that strengthen/weaken based on spike timing
 - **M8 |  First real task:** gesture classification, fully on-device
 
 ## The Cross-Validation Principle
-A neural network you can't verify would be a neural network you're just hoping works. I will run each milestone to be checked against Brian2.
+A neural network you can't verify would be a neural network hoping "just works." I plan to run each milestone to be checked against Brian2.
 
+## What is Brian2?
 Brian2 is an already established, peer-reviewed Python SNN simulator and it runs on the identical math.
 
-If any of the "buckets" leak differently in C++ than in Python, would prefer to find out before trusting the hardware.
+If any of the "buckets" leak differently in C++ than in Python, most people would prefer to find out software-wise, before trusting the hardware isn't broken.
 
 > Most of Python's tooling is free and open-source, as I want everything in this project to be!
 
 ## Want to Learn the Neuroscience Behind This Project?
 - [Neuronal Dynamics](https://neuronaldynamics.epfl.ch/) | Wulfram Gerstner's free EPFL textbook | Chapter 1 covers the LIF model this project implements
 
-- [Principles of Neural Science](https://archive.org/details/principlesofneur00kan) | Kandel et al. | I consider it "the bible of my neuroscience & biology" studies, above is the Internet Archive link for it
+- [Principles of Neural Science](https://archive.org/details/principlesofneur00kan) | Kandel et al. | I consider it "the bible" of my neuroscience & biology studies. *(The hyperlink is the Internet Archive deposit for it)*
 
-- [Brian2 documentation & tutorials](https://brian2.readthedocs.io/) — build the same neuron in Python in an afternoon
+- [Brian2 documentation & tutorials](https://brian2.readthedocs.io/) | For building the equivalent SSN in Python
 
 ## Contributing
-Issues, ideas, and pull requests are all welcome. Especially from anyone experimenting with SNNs! I'm interested a lot in computational neuroscience, so if you build something with SpikeStick, I genuinely want to hear about it!!
+Issues, ideas, and pull requests are all welcome. **Especially** from anyone experimenting with SNNs. One of my interests is computational neuroscience, so if you build something with SpikeStick, I genuinely want to hear about it!!
 
-## Re-going Over License, Gotta Make Sure
+## Re-going Over License, Gotta Make Sure Yall Read It lol
 
 BSD 3-Clause. Free to use, copy, modify, and redistribute, in source or binary form. Two conditions and one protection:
 
