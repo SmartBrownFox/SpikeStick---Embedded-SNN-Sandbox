@@ -15,7 +15,7 @@ Platform Board Framework License: **BSD 3-Clause Status**
 
 SpikeStick is a dependency-light spiking neural network (SNN) that runs on-device, in which I am using an M5Stack StickC Plus2 which is a wearable ESP32 microcontroller the size of a thumb drive.
 
-Instead of artificial neurons whcih are used in deep learning settings (continuous activations, matrix multiplies, GPUs), this project uses leaky integrate-and-fire (LIF) neurons which is the abstraction equivalent ("equivalent," being used loosely) computational neuroscientists use to model real biological neurons.
+Instead of artificial neurons which are used in deep learning settings (continuous activations, matrix multiplies, GPUs), this project uses leaky integrate-and-fire (LIF) neurons which is the abstraction equivalent ("equivalent," being used loosely) computational neuroscientists use to model real biological neurons.
 
 The information is carried by discrete spikes, not floats.
 
